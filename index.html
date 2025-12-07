@@ -1,0 +1,230 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой простой статичный сайт</title>
+    <style>
+        /* Общие стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Стили для шапки */
+        header {
+            background: linear-gradient(135deg, #2c3e50, #4a6491);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Стили для основного контента */
+        main {
+            flex: 1;
+            padding: 3rem 0;
+        }
+
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #4a6491;
+        }
+
+        .card p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .features {
+            list-style-type: none;
+            margin-top: 1.5rem;
+        }
+
+        .features li {
+            padding: 0.5rem 0;
+            padding-left: 1.8rem;
+            position: relative;
+        }
+
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        /* Стили для футера */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-info {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+        }
+
+        .footer-info h3 {
+            margin-bottom: 1rem;
+            color: #ecf0f1;
+        }
+
+        .copyright {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+
+            .content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1.5rem;
+            }
+
+            .footer-info {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <h1>Добро пожаловать на мой сайт</h1>
+            <p>Простой, но элегантный статичный сайт, созданный с использованием HTML и CSS в одном файле. Идеально подходит для быстрого развертывания.</p>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <div class="container">
+            <div class="content">
+                <div class="card">
+                    <h2>О сайте</h2>
+                    <p>Этот сайт является примером статичной веб-страницы, созданной с использованием только HTML и CSS. Все стили включены в один файл для простоты развертывания.</p>
+                    <p>Статичные сайты отлично подходят для проектов, которые не требуют частого обновления контента или динамического взаимодействия с пользователями.</p>
+                    <p>Они быстро загружаются, безопасны и легко размещаются на любом хостинге.</p>
+                </div>
+
+                <div class="card">
+                    <h2>Преимущества</h2>
+                    <p>Статичные сайты имеют ряд преимуществ по сравнению с динамическими:</p>
+                    <ul class="features">
+                        <li>Высокая скорость загрузки</li>
+                        <li>Улучшенная безопасность</li>
+                        <li>Простота развертывания</li>
+                        <li>Низкие требования к хостингу</li>
+                        <li>Легкость в обслуживании</li>
+                        <li>Отличная SEO-оптимизация</li>
+                    </ul>
+                    <p>Благодаря этим преимуществам, статичные сайты остаются популярным выбором для многих типов проектов.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Простой статичный сайт</h3>
+                    <p>Создан с использованием чистого HTML и CSS. Все содержимое и стили находятся в одном файле для максимальной простоты.</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Простой статичный сайт. Все права защищены.</p>
+                <p>Сайт создан в образовательных целях.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
